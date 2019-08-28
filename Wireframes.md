@@ -1,18 +1,18 @@
 ## Wireframe
 ### Home Page
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/homePage-1.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/HOMEPAGE.png)
 
 ## Authentication 
 
 ### Register
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/authentification-1.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/REGISTER.png)
 
 ### Login
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/authentification-2.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/LOGIN.png)
 
 ## Check Health creation 
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/checkHealth-1.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/CHECKHEALTH.png)
 
-## CH list
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/list-1.png)
+## Check Health list
+![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/LISTOFCHECKS.png)
 
