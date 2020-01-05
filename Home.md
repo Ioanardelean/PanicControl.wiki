@@ -1,6 +1,6 @@
 # PanicControl 
 
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/logo/LogoMakr_2S2Yho.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/LogoMakr_2S2Yho.png)
 ## Pitch
 
 Panic Control is a up-time web application, that tracks the health servers status of a customer website and manages communication during an incident. The main features of Panic Control is monitoring and alerting. 
