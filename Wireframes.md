@@ -1,29 +1,29 @@
 # Wireframe
 ## Home Page
 ### Desktop
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/HOMEPAGE.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/HOMEPAGE.png)
 ### Mobil 
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/homemobil.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/homemobil.png)
 
 ## Authentication 
 
 ## Register
 ### Desktop
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/REGISTER.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/REGISTER.png)
 ### Mobil 
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/registerMobil.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/registerMobil.png)
 ## Login
 ### Desktop
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/LOGIN.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/LOGIN.png)
 ### Mobil 
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/loginMobil.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/loginMobil.png)
 ## Check Health creation 
 ### Desktop
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/CHECKHEALTH.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/CHECKHEALTH.png)
 ### Mobil 
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/checkMobil.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/checkMobil.png)
 ## Check Health list
 ### Desktop
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/LISTOFCHECKS.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/LISTOFCHECKS.png)
 ### Mobil 
-![](https://github.com/Ioanardelean/PanicControl/blob/master/Resources/wireframe/listMobil.png)
+![](https://github.com/Ioanardelean/PanicControl/blob/master/project-resources/wireframe/listMobil.png)
